@@ -12,7 +12,7 @@ proc-macro = true
 
 [dependencies]
 deriving-via-impl = { version = "=2.3.1", path = "../deriving_via_impl" }
-itertools = "0.15.0"
+itertools = "0.16.0"
 quote = { workspace = true }
 proc-macro2 = "1.0.107"
 strum = "0.28.0"
